@@ -1,0 +1,16 @@
+SCHEDA ALLENAMENTO - app installabile
+
+1. Carica TUTTO il contenuto di questa cartella su uno spazio web con indirizzo https
+   (GitHub Pages, Netlify, Cloudflare Pages o un tuo sito). index.html deve stare nella
+   cartella principale dello spazio, insieme agli altri file.
+
+2. Manda il link a chi vuoi.
+
+3. Su iPhone: aprire il link in Safari, toccare Condividi, poi "Aggiungi alla schermata Home".
+   Da quel momento si apre dall'icona, a tutto schermo, anche senza connessione.
+
+I dati (progressi, profilo, misure) restano sul telefono di ciascuno.
+Per spostarli da un'altra copia della scheda: Progressi > Copia di sicurezza.
+
+Per aggiornare l'app basta sostituire i file sullo spazio web: i telefoni prendono
+la versione nuova alla prima apertura con la connessione attiva.
